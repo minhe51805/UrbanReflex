@@ -463,7 +463,7 @@ This project is licensed under the **GNU General Public License v3.0** - see the
 
 **Key Points:**
 
-- ✅ Free to use, modify, and distribute
+- ✅ Free to use, modify, and distribute.
 - ✅ Source code must be made available
 - ✅ Modifications must use same GPL-3.0 license
 - 📖 Full license: https://www.gnu.org/licenses/gpl-3.0.html
